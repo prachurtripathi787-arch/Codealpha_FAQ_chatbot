@@ -1,0 +1,82 @@
+[
+    {
+        "question": "How can I reset my password?",
+        "answer": "You can reset your password by going to Account Settings and selecting the Reset Password option."
+    },
+    {
+        "question": "How do I create a new account?",
+        "answer": "Click on the Sign Up button and enter your name, email address, and password to create an account."
+    },
+    {
+        "question": "How can I update my profile?",
+        "answer": "Open your Profile Settings, update the required information, and click Save Changes."
+    },
+    {
+        "question": "How do I contact customer support?",
+        "answer": "You can contact customer support through the Help and Support section of the application."
+    },
+    {
+        "question": "How can I change my email address?",
+        "answer": "Go to Account Settings, select Email Address, enter your new email, and save the changes."
+    },
+    {
+        "question": "How do I change my password?",
+        "answer": "Go to Account Settings, choose Change Password, enter your current and new password, and save it."
+    },
+    {
+        "question": "What should I do if I forgot my username?",
+        "answer": "Use the Forgot Username option on the login page or contact customer support for assistance."
+    },
+    {
+        "question": "How do I log out?",
+        "answer": "Click on your profile icon and select the Log Out option."
+    },
+    {
+        "question": "How can I delete my account?",
+        "answer": "Go to Account Settings and select the Delete Account option. Follow the instructions to confirm."
+    },
+    {
+        "question": "How do I search for information?",
+        "answer": "Use the search bar available on the main page to quickly find the information you need."
+    },
+    {
+        "question": "Can I use the application on my phone?",
+        "answer": "Yes, the application can be accessed through a compatible mobile browser."
+    },
+    {
+        "question": "What should I do if the application is not working?",
+        "answer": "Try refreshing the page and checking your internet connection. If the issue continues, contact support."
+    },
+    {
+        "question": "How can I get help with a technical issue?",
+        "answer": "Visit the Help and Support section and provide details about the technical issue."
+    },
+    {
+        "question": "How do I update my account information?",
+        "answer": "Open your Profile or Account Settings, make the required changes, and click Save."
+    },
+    {
+        "question": "Is my account information secure?",
+        "answer": "Your account information should be protected using appropriate security measures. Avoid sharing your password with anyone."
+    },
+    {
+        "question": "How do I find a specific feature?",
+        "answer": "Use the navigation menu or search bar to locate the feature you are looking for."
+    },
+    {
+        "question": "Why can't I log in to my account?",
+        "answer": "Check that your username and password are correct. If you still cannot log in, use the password reset option."
+    },
+    {
+        "question": "How do I save my changes?",
+        "answer": "After updating your information, click the Save Changes button to apply the changes."
+    },
+    {
+        "question": "How can I report a problem?",
+        "answer": "Go to the Help and Support section and submit a description of the problem you are experiencing."
+    },
+    {
+        "question": "Where can I find help?",
+        "answer": "You can find helpful information in the Help and Support section of the application."
+    }
+]
